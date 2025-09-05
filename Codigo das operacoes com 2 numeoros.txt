@@ -1,0 +1,25 @@
+import java.util.Scanner;
+
+public class Main 
+{
+    public static void main (String[]args){
+        Scanner scanner = new Scanner(System.in);
+        
+        System.out.println("Digite um numero : ");   
+        int numeroUm = scanner.nextInt();
+        
+        System.out.println("digite o segundo numero : ");
+        int numeroDois = scanner.nextInt();
+        
+        int subtracao = numeroUm - numeroDois;
+        int multiplicacao = numeroUm * numeroDois;
+        int divisao = numeroUm / numeroDois;
+    
+        System.out.println("-A subtração dos numero é " + (numeroUm - numeroDois));
+        System.out.println(", A multiplicação dos numeros é " + (numeroUm * numeroDois) );
+        System.out.println(", A divisão dos numeros é "+ (numeroUm / numeroDois));
+        scanner.close();
+   
+    }
+
+}
